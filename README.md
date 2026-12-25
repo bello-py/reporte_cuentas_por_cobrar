@@ -35,4 +35,5 @@ Escribe el nombre del archivo de ventas cuando lo pida.
 - Espera las columnas en el orden indicado.
 - No interpreta cantidades escritas con letras.
 - Cada ejecución reemplaza los archivos de salida anteriores.
+
 Autor: bello-py
